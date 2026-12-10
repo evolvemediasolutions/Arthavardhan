@@ -1,0 +1,14 @@
+{
+  "mode": "auto",
+  "date": "9 Dec 2026",
+  "session": "PM",
+  "rate24": 12870.1,
+  "rate22": 11789,
+  "rate18": 9652.6,
+  "history": [
+    { "date": "4 Dec", "rate24": 12574.7, "rate22": 11518.4, "rate18": 9431 },
+    { "date": "7 Dec", "rate24": 12894.5, "rate22": 11811.4, "rate18": 9670.9 },
+    { "date": "8 Dec", "rate24": 12896.6, "rate22": 11813.3, "rate18": 9672.5 },
+    { "date": "9 Dec", "rate24": 12870.1, "rate22": 11789, "rate18": 9652.6 }
+  ]
+}
