@@ -8,7 +8,7 @@
 <meta property="og:title" content="Arthavardhan Gold | Gold expertise with institutional discipline">
 <meta property="og:description" content="Gold appraisal, re-appraisal, collateral verification, audit support and acquisition for banks, NBFCs and the public.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#2B1A0E">
+<meta name="theme-color" content="#052e59">
 <link rel="icon" type="image/png" href="mono.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
@@ -18,7 +18,7 @@
    PICTURE: the 3D gold piece on a brown velvet stage; elsewhere thin gold rules, ledgers and a 1917 hallmark numeral.
    COLOUR and TYPE: NAC palette, white/ivory ground, antique gold #B2822D, deep brown #2B1A0E; Cormorant Garamond headings, Jost body.
    LAYOUT: rate strip, header, hash pages (home, about, services, institutions, sell, rates, contact), brown footer; square buttons. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14100c);--ivory:light-dark(#faf6ee,#1c1610);--sand:light-dark(#f2e8d5,#261d14);--ink:light-dark(#2a2a2a,#f1eadf);--mute:light-dark(#6b5d4f,#c2b3a0);--gold:#B2822D;--goldt:light-dark(#9a6e22,#d9b06a);--goldl:#e6c98a;--brown:#2B1A0E;--line:light-dark(#e9dfcc,#3a2d20)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14100c);--ivory:light-dark(#faf6ee,#1c1610);--sand:light-dark(#f2e8d5,#261d14);--ink:light-dark(#2a2a2a,#f1eadf);--mute:light-dark(#6b5d4f,#c2b3a0);--gold:#B2822D;--goldt:light-dark(#9a6e22,#d9b06a);--goldl:#e6c98a;--brown:#052e59;--navy:#052e59;--navy2:#073f7a;--navyt:light-dark(#052e59,#8ab8f0);--line:light-dark(#e9dfcc,#3a2d20)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
@@ -26,10 +26,10 @@ h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-hei
 h1{font-size:clamp(32px,3.5vw,46px)}h2{font-size:clamp(26px,2.5vw,34px)}h3{font-size:21px}h1 em,h2 em{font-style:italic;color:var(--goldt);font-weight:500}a{color:inherit}p{margin:0}
 .band{padding:clamp(40px,5.5vw,76px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}.sub{color:var(--mute);max-width:60ch;margin-top:12px;font-size:16px}
 .rule{display:flex;align-items:center;gap:12px;color:var(--goldt);font:500 13px Jost,sans-serif;margin-bottom:12px}.rule::before{content:"";width:34px;height:1px;background:var(--gold)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 24px;border:0;border-radius:0;font:500 15px Jost,sans-serif;text-decoration:none;cursor:pointer;background:var(--gold);color:#fff;transition:background .2s,transform .15s}
-.btn:hover{background:#9a6e22;transform:translateY(-1px)}.btn.dark{background:var(--brown);color:#fff}.btn.line{background:transparent;color:var(--goldt);box-shadow:inset 0 0 0 1px var(--gold)}.btn.line:hover{background:var(--gold);color:#fff}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.logo{display:block;background:var(--goldt);-webkit-mask:url(logo-full.png) center/contain no-repeat;mask:url(logo-full.png) center/contain no-repeat;aspect-ratio:955/533}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 24px;border:0;border-radius:0;font:500 15px Jost,sans-serif;text-decoration:none;cursor:pointer;background:var(--navy);color:#fff;transition:background .2s,transform .15s}
+.btn:hover{background:var(--navy2);transform:translateY(-1px)}.btn.dark{background:var(--brown);color:#fff}.btn.line{background:transparent;color:var(--navyt);box-shadow:inset 0 0 0 1px var(--navy)}.btn.line:hover{background:var(--navy);color:#fff}
+:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+.logo{display:inline-flex;align-items:center;justify-content:center;overflow:hidden;background:light-dark(transparent,#fff)}.logo img{display:block;width:100%;height:100%;object-fit:contain;transform:scale(1.48)}
 .page{display:none}.page.on{display:block;animation:fade .35s ease}@keyframes fade{from{opacity:0}}
 .ph{background:light-dark(#fbf0d6,#3f3218);border-bottom:1px dashed var(--gold);padding:0 4px}
 .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.small{font-size:13px;color:var(--mute)}.hide{display:none!important}
@@ -40,24 +40,24 @@ html.js .rv{opacity:0;transform:var(--from,translateY(24px));transition:opacity 
 <body>
 
 <style>
-.strip{background:var(--brown);color:#eadbc4;font-size:13px;overflow:hidden;white-space:nowrap}.strip .run{display:inline-flex;gap:46px;padding:8px 0;animation:run 44s linear infinite}.strip b{color:var(--goldl);font-weight:500}@keyframes run{to{transform:translateX(-50%)}}
-header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.hd{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:8px max(5vw,16px)}.hd>.logo{width:100px;flex:none}
-.hd nav{display:flex;gap:2px;margin-inline-start:auto}.hd nav a{text-decoration:none;padding:10px 9px;font-size:14px;font-weight:500}.hd nav a:hover{color:var(--goldt)}.hd nav a[aria-current=page]{color:var(--goldt);box-shadow:inset 0 -1.5px 0 var(--gold)}
+.strip{background:var(--navy);color:#eadbc4;font-size:13px;overflow:hidden;white-space:nowrap}.strip .run{display:flex;width:max-content;padding:8px 0;animation:run 48s linear infinite;will-change:transform}.strip:hover .run{animation-play-state:paused}.strip .track{display:flex;align-items:center;gap:46px;padding-right:46px;flex-shrink:0}.strip b{color:var(--goldl);font-weight:500}@keyframes run{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+header{position:sticky;top:0;z-index:40;padding:0 max(5vw,16px);background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:8px 0}.hd>.logo{width:136px;height:56px;flex:none}
+.hd nav{display:flex;gap:2px;margin-inline-start:auto}.hd nav a{text-decoration:none;padding:10px 9px;font-size:14px;font-weight:500}.hd nav a:hover{color:var(--navyt)}.hd nav a[aria-current=page]{color:var(--navyt);box-shadow:inset 0 -2px 0 var(--navy)}
 .menu{display:none;margin-inline-start:auto;min-height:44px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Jost,sans-serif;padding:0 16px;cursor:pointer}
 @media(max-width:1140px){.hd .btn{display:none}}
 @media(max-width:900px){.menu{display:block}.hd nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px) 16px;flex-direction:column}.hd nav.open{display:flex}.hd nav a{padding:12px 4px;border-bottom:1px solid var(--line)}}
 </style>
-<div class="strip" aria-label="Today's gold rates"><div class="run" id="run"><span>Loading today's IBJA gold rate…</span></div></div>
+<div class="strip" aria-label="Today's gold rates"><div class="run" id="run"><div class="track"><span>Loading today's IBJA gold rate…</span></div><div class="track" aria-hidden="true"><span>Loading today's IBJA gold rate…</span></div></div></div>
 <header><div class="hd">
-  <a href="#home" class="logo" aria-label="Arthavardhan Gold home"></a>
+  <a href="#home" class="logo" aria-label="Arthavardhan Gold home"><img src="AVD_Gold_Logo%20png.png" alt="Arthavardhan Gold"></a>
   <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#institutions">For institutions</a><a href="#sell">Sell gold</a><a href="#doorstep">Doorstep</a><a href="#rates">Gold rate</a><a href="#contact">Contact</a></nav>
   <a class="btn" href="#doorstep">Book a visit</a>
 </div></header>
 
 <style>
-.hero{background:radial-gradient(70% 90% at 72% 45%,#4a2d16 0%,#2B1A0E 55%,#170d06 100%);color:#f3e7d3;position:relative;overflow:hidden}
+.hero{background:radial-gradient(70% 90% at 72% 45%,#0b4684 0%,#052e59 55%,#021830 100%);color:#f3e7d3;position:relative;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:18px;border:1px solid #b2822d55;pointer-events:none}
 .hero h1{color:#fff8ec}.hero h1 em{color:var(--goldl)}.hero .sub{color:#dccab0}.hero .rule{color:var(--goldl)}.hero .rule::before{background:var(--goldl)}
 .heroG{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(16px,3vw,40px);align-items:center}@media(max-width:880px){.heroG{grid-template-columns:minmax(0,1fr)}}
@@ -65,7 +65,7 @@ header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 9
 .tag{position:absolute;top:12px;right:12px;color:#eadbc4;font-size:12.5px;pointer-events:none;z-index:2;border:1px solid #ffffff26;padding:4px 10px;background:#00000033}
 .items{position:absolute;left:10px;right:10px;bottom:10px;display:flex;gap:6px;justify-content:center;flex-wrap:wrap;z-index:2}
 .items button{min-height:40px;padding:0 14px;border:1px solid #b2822d88;background:#00000040;color:#f3e7d3;font:500 13.5px Jost,sans-serif;cursor:pointer}.items button[aria-pressed=true]{background:var(--gold);color:#fff;border-color:var(--gold)}
-.hero .btn.line{color:var(--goldl);box-shadow:inset 0 0 0 1px var(--goldl)}
+.hero .btn.line{color:var(--goldl);box-shadow:inset 0 0 0 1px var(--goldl)}.hero .btn.line:hover,.ctab .btn.line:hover{background:var(--goldl);color:var(--brown)}
 .since{display:flex;gap:24px;flex-wrap:wrap;margin-top:28px;padding-top:20px;border-top:1px solid #b2822d44;font-size:14px;color:#dccab0}.since b{display:block;font:600 26px "Cormorant Garamond",serif;color:var(--goldl)}
 .rateband{background:var(--ivory);border-bottom:1px solid var(--line)}
 .rb{max-width:1180px;margin:0 auto;padding:18px max(5vw,16px);display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr)) auto;gap:0;align-items:center}
@@ -75,7 +75,7 @@ header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 9
 
 <main>
 <style>
-.ctab{background:var(--brown);color:#eadbc4;position:relative;overflow:hidden}.ctab::before{content:"";position:absolute;inset:14px;border:1px solid #b2822d44;pointer-events:none}
+.ctab{background:var(--navy);color:#eadbc4;position:relative;overflow:hidden}.ctab::before{content:"";position:absolute;inset:14px;border:1px solid #b2822d44;pointer-events:none}
 .ctab .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) auto;gap:24px;align-items:center}@media(max-width:820px){.ctab .wrap{grid-template-columns:minmax(0,1fr)}}
 .ctab h2{color:#fff8ec}.ctab h2 em{color:var(--goldl)}.ctab .sub{color:#cdb89b}.ctab .cta{margin-top:0}.ctab .btn.line{color:var(--goldl);box-shadow:inset 0 0 0 1px var(--goldl)}
 .trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-size:13.5px;color:#cdb89b}.trust span::before{content:"◆";color:var(--gold);font-size:9px;margin-right:7px;vertical-align:2px}
@@ -151,12 +151,12 @@ header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 9
   </div></div>
 
 <style>
-.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.doors .c{background:#5a3a1c;color:#f3e7d3}@media(max-width:760px){.doors{grid-template-columns:minmax(0,1fr)}}
-.doors a{padding:clamp(32px,5vw,64px) max(5vw,16px);text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:260px;justify-content:flex-end;transition:filter .2s}.doors a:hover{filter:brightness(1.08)}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.doors .c{background:#093d73;color:#f3e7d3}@media(max-width:760px){.doors{grid-template-columns:minmax(0,1fr)}}
+.doors a{padding:clamp(28px,3.5vw,44px) clamp(22px,2.5vw,32px);text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:260px;justify-content:flex-end;transition:filter .2s}.doors a:hover{filter:brightness(1.08)}
 .doors .a{background:var(--brown);color:#f3e7d3}.doors .b{background:var(--gold);color:#fff}.doors h2{color:inherit}.doors p{opacity:.85;max-width:44ch}.doors span{font-weight:500;margin-top:8px}
 </style>
-  <div class="doors"><a class="a" href="#institutions"><h2>For banks, NBFCs and institutions</h2><p>Panel appraisal, portfolio re-appraisal, collateral verification and audit support.</p><span>Request a proposal →</span></a>
-    <a class="b" href="#sell"><h2>Sell your gold</h2><p>Testing in front of you, a written valuation and payment to your bank account.</p><span>How selling works →</span></a><a class="c" href="#doorstep"><h2>We come to you</h2><p>Valuation and purchase at your home or office, at a time you choose.</p><span>Book a doorstep visit →</span></a></div>
+  <div class="band"><div class="wrap"><div class="doors"><a class="a" href="#institutions"><h2>For banks, NBFCs and institutions</h2><p>Panel appraisal, portfolio re-appraisal, collateral verification and audit support.</p><span>Request a proposal →</span></a>
+    <a class="b" href="#sell"><h2>Sell your gold</h2><p>Testing in front of you, a written valuation and payment to your bank account.</p><span>How selling works →</span></a><a class="c" href="#doorstep"><h2>We come to you</h2><p>Valuation and purchase at your home or office, at a time you choose.</p><span>Book a doorstep visit →</span></a></div></div></div>
 </section>
 
 <!-- ===================== ABOUT ===================== -->
@@ -265,7 +265,7 @@ header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 9
 <!-- ===================== DOORSTEP ===================== -->
 <style>
 .dsG{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}@media(max-width:860px){.dsG{grid-template-columns:minmax(0,1fr)}}
-.chips{display:flex;gap:8px;flex-wrap:wrap}.chips button{min-height:46px;padding:6px 13px;border:1px solid #c9b48c;background:var(--bg);color:var(--ink);font:500 13.5px Jost,sans-serif;cursor:pointer;line-height:1.25}.chips button[aria-pressed=true]{background:var(--brown);color:#fff8ec;border-color:var(--brown)}.chips small{display:block;font-size:11.5px;opacity:.8}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chips button{min-height:46px;padding:6px 13px;border:1px solid #c9b48c;background:var(--bg);color:var(--ink);font:500 13.5px Jost,sans-serif;cursor:pointer;line-height:1.25}.chips button[aria-pressed=true]{background:var(--navy);color:#fff8ec;border-color:var(--navy)}.chips small{display:block;font-size:11.5px;opacity:.8}
 .vis{list-style:none;margin:24px 0 0;padding:0}.vis li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}.vis b{font:600 19px "Cormorant Garamond",serif;color:var(--goldt)}.vis p{color:var(--mute);font-size:15px}
 @media(max-width:520px){.vis li{grid-template-columns:minmax(0,1fr);gap:2px}}
 .dsfor{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border:1px solid var(--line);margin-top:28px}.dsfor div{padding:22px}.dsfor div+div{border-left:1px solid var(--line)}.dsfor p{color:var(--mute);font-size:15px;margin-top:6px}@media(max-width:700px){.dsfor{grid-template-columns:minmax(0,1fr)}.dsfor div+div{border-left:0;border-top:1px solid var(--line)}}
@@ -295,7 +295,7 @@ header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 9
 
 <!-- ===================== RATES ===================== -->
 <style>
-.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--brown);color:#eadbc4;margin-top:26px;border:1px solid var(--gold);outline:1px solid #b2822d55;outline-offset:5px}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--navy);color:#eadbc4;margin-top:26px;border:1px solid var(--gold);outline:1px solid #b2822d55;outline-offset:5px}
 .board div{padding:22px 24px;border-left:1px solid #b2822d44}.board div:first-child{border:0}.board small{font-size:13px;color:#cdb89b}.board b{display:block;font:600 clamp(28px,3vw,38px)/1.15 "Cormorant Garamond",serif;color:var(--goldl);white-space:nowrap}.board span{font-size:13px;color:#cdb89b}
 @media(max-width:600px){.board{grid-template-columns:minmax(0,1fr)}.board div{border-left:0;border-top:1px solid #b2822d44}}
 .meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:18px;font-size:14px;color:var(--mute)}.meta b{color:var(--ink);font-weight:500}
@@ -347,11 +347,11 @@ form.f{display:grid;gap:14px;background:var(--ivory);border:1px solid var(--line
 <style>
 footer{background:var(--brown);color:#cdb89b;padding:48px max(5vw,16px) 40px;font-size:14px}
 .ft{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:28px}@media(max-width:860px){.ft{grid-template-columns:repeat(2,minmax(0,1fr))}.ft>div:first-child{grid-column:1/-1}}
-footer .logo{width:150px;background:var(--goldl)}footer h4{color:#fff8ec;margin:0 0 10px;font:600 17px "Cormorant Garamond",serif}footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}footer a{text-decoration:none}footer a:hover{color:var(--goldl)}
+footer .logo{width:170px;height:74px;padding:4px 8px;background:#fff}footer h4{color:#fff8ec;margin:0 0 10px;font:600 17px "Cormorant Garamond",serif}footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}footer a{text-decoration:none}footer a:hover{color:var(--goldl)}
 footer .ph{background:#fbf0d6;color:#2a2a2a}.fine{max-width:1180px;margin:28px auto 0;border-top:1px solid #b2822d33;padding-top:16px;font-size:13px;color:#a8957c}
 </style>
 <footer><div class="ft">
-  <div><span class="logo"></span><p style="max-width:42ch;margin-top:12px">Gold appraisal, re-appraisal, collateral verification, audit support and acquisition, backed by the NAC family's experience in gold since 1917.</p></div>
+  <div><span class="logo"><img src="AVD_Gold_Logo%20png.png" alt="Arthavardhan Gold"></span><p style="max-width:42ch;margin-top:12px">Gold appraisal, re-appraisal, collateral verification, audit support and acquisition, backed by the NAC family's experience in gold since 1917.</p></div>
   <div><h4>Services</h4><ul><li><a href="#services">Appraisal and re-appraisal</a></li><li><a href="#services">Collateral verification</a></li><li><a href="#services">Audit support</a></li><li><a href="#sell">Gold acquisition</a></li></ul></div>
   <div><h4>Clients</h4><ul><li><a href="#institutions">Banks and NBFCs</a></li><li><a href="#institutions">Gold-loan companies</a></li><li><a href="#sell">Jewellers and individuals</a></li><li><a href="#rates">Today's gold rate</a></li></ul></div>
   <div><h4>Company</h4><ul><li><a href="#about">About us</a></li><li><a href="#contact">Contact</a></li><li class="o-phone"></li></ul></div>
@@ -360,7 +360,7 @@ footer .ph{background:#fbf0d6;color:#2a2a2a}.fine{max-width:1180px;margin:28px a
 <style>
 .fab{position:fixed;right:20px;bottom:20px;z-index:35;display:flex;align-items:center;gap:10px;background:#1f8f4e;color:#fff;text-decoration:none;padding:0 18px 0 14px;height:52px;border-radius:999px;box-shadow:0 10px 26px #0004;font-weight:500}.fab svg{flex:none}
 .mbar{position:fixed;left:0;right:0;bottom:0;z-index:36;display:none;grid-template-columns:1fr 1fr 1.3fr;background:var(--brown);border-top:1px solid #b2822d66}
-.mbar a{min-height:56px;display:flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;color:#f3e7d3;font-weight:500;font-size:14.5px;border-left:1px solid #b2822d33}.mbar a:first-child{border:0}.mbar a.g{background:var(--gold);color:#fff}
+.mbar a{min-height:56px;display:flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;color:#f3e7d3;font-weight:500;font-size:14.5px;border-left:1px solid #b2822d33}.mbar a:first-child{border:0}.mbar a.g{background:var(--navy);color:#fff}
 @media(max-width:760px){.fab{display:none}.mbar{display:grid}footer{padding-bottom:90px}}
 </style>
 <a class="fab" href="#" data-wa="Hello Arthavardhan Gold, I have a question." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp us</a>
@@ -408,14 +408,14 @@ $('#faqs').innerHTML=[['Which gold rate do you use?','For institutions, we use t
 /* ---- gold rate: /api/rates (IBJA or manual) with rates.json as fallback ---- */
 async function loadRates(){for(const u of ['/api/rates','rates.json']){try{const r=await fetch(u,{cache:'no-store'});if(r.ok){const j=await r.json();if(j&&+j.rate24)return j}}catch(e){}}return null}
 function showRates(R){
-  if(!R){$('#run').innerHTML='<span>Today\'s gold rate is being updated. Please check back shortly.</span>';$('#hist').innerHTML='<tr><td colspan="4" class="small">Rates are being updated.</td></tr>';return}
+  if(!R){const msg='<span>Today\'s gold rate is being updated. Please check back shortly.</span>'.repeat(4);$('#run').innerHTML=`<div class="track">${msg}</div><div class="track" aria-hidden="true">${msg}</div>`;$('#hist').innerHTML='<tr><td colspan="4" class="small">Rates are being updated.</td></tr>';return}
   const auto=!R.source||R.source==='ibja';const own=/sheet|manual/.test(R.source||'');const src=own?'Arthavardhan Gold':'IBJA benchmark';
   set('.r24',inr(R.rate24));set('.r22',inr(R.rate22));set('.r18',inr(R.rate18));
   [['p24',R.rate24],['p22',R.rate22],['p18',R.rate18]].forEach(([c,v])=>set('.'+c,inr(Math.round(v*10))+' per 10 g'));
   set('.o-date',R.date||'');set('.o-sess',R.session?(R.session=='AM'?'AM (opening)':'PM (closing)'):'–');set('.o-src',src);
   set('.o-when',`${R.date||''}${R.session?' · '+R.session:''} · ${own?'Arthavardhan Gold rate':'Source: IBJA'}`);
   const t=`<span>${own?'Today\'s gold rate':'IBJA gold rate'}${R.date?' · '+R.date:''}${R.session?' '+R.session:''}</span><span>24K 999 <b>${inr(R.rate24)}/g</b></span><span>22K 916 <b>${inr(R.rate22)}/g</b></span><span>18K 750 <b>${inr(R.rate18)}/g</b></span><span>Excl. GST and making charges</span>`;
-  $('#run').innerHTML=t+t;
+  const rep=t.repeat(3);$('#run').innerHTML=`<div class="track">${rep}</div><div class="track" aria-hidden="true">${rep}</div>`;
   const h=(R.history||[]).slice().reverse();
   $('#hist').innerHTML=h.length?h.map(d=>`<tr><td>${String(d.date)}</td><td>${inr(d.rate24)}</td><td>${inr(d.rate22)}</td><td>${inr(d.rate18||d.rate24*.75)}</td></tr>`).join(''):'<tr><td colspan="4" class="small">No recent days to show.</td></tr>';
 }
@@ -472,10 +472,10 @@ function three(){
   const T=window.THREE;if(!T)throw 0;
   const R=new T.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputEncoding=T.sRGBEncoding;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.1;
   const scene=new T.Scene(),cam=new T.PerspectiveCamera(32,1,.1,50);cam.position.set(0,.6,7.2);cam.lookAt(0,.1,0);
-  const env=new T.Scene();env.add(new T.Mesh(new T.BoxGeometry(30,30,30),new T.MeshBasicMaterial({color:0x1d1209,side:T.BackSide})));
-  [[0,9,0,14,4,0xfff4de],[-9,2,3,4,10,0xffe6b8],[9,1,-2,4,10,0xffffff],[0,-3,9,10,2,0x8a5a2a],[4,4,9,3,3,0xffffff]].forEach(([x,y,z,w,h,c])=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:c,side:T.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);env.add(m)});
+  const env=new T.Scene();env.add(new T.Mesh(new T.BoxGeometry(30,30,30),new T.MeshBasicMaterial({color:0x031b36,side:T.BackSide})));
+  [[0,9,0,14,4,0xfff4de],[-9,2,3,4,10,0xffe6b8],[9,1,-2,4,10,0xffffff],[0,-3,9,10,2,0x1a4b82],[4,4,9,3,3,0xffffff]].forEach(([x,y,z,w,h,c])=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:c,side:T.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);env.add(m)});
   scene.environment=new T.PMREMGenerator(R).fromScene(env,.02).texture;
-  const key=new T.DirectionalLight(0xfff0d0,1.1);key.position.set(3,5,4);scene.add(key,new T.AmbientLight(0x3a2614,.45));
+  const key=new T.DirectionalLight(0xfff0d0,1.1);key.position.set(3,5,4);scene.add(key,new T.AmbientLight(0x0a2e52,.45));
   const gold=new T.MeshStandardMaterial({color:0xe9b84e,metalness:1,roughness:.2,envMapIntensity:1.25});
   const mk=(w,h,draw)=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.fillStyle='#808080';x.fillRect(0,0,w,h);draw(x,w,h);return{t:new T.CanvasTexture(c),x}};
   const coinTex=mk(512,512,(x,w)=>{x.strokeStyle='#e0e0e0';x.lineWidth=22;x.beginPath();x.arc(w/2,w/2,236,0,7);x.stroke();x.lineWidth=4;x.beginPath();x.arc(w/2,w/2,205,0,7);x.stroke();x.fillStyle='#dcdcdc';x.font='600 34px "Cormorant Garamond", serif';x.textAlign='center';x.fillText('ARTHAVARDHAN',w/2,420);x.fillText('999.9',w/2,128)});
