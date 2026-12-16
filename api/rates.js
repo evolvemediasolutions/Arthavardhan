@@ -148,8 +148,8 @@ async function handler(req, res) {
 
   if (sheet.length && sheet[sheet.length - 1].iso === today) out = build(sheet, 'sheet');
   if (!out) {
-    if (Date.now() - ibjaCache.at > 15 * 60e3 || !ibjaCache.rows.length) {
-      const html = await get(IBJA_URL);
+    if (Date.now() - ibjaCache.at > 5 * 60e3 || !ibjaCache.rows.length) {
+      const html = await get(`${IBJA_URL}?t=${Date.now()}`);
       const rows = html ? parseIbja(html) : [];
       if (rows.length) ibjaCache = { at: Date.now(), rows };
     }
