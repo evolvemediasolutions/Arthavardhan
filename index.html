@@ -590,7 +590,9 @@
     }
 
     @media(max-width:760px) {
-      .hero::before, .ctab::before {
+
+      .hero::before,
+      .ctab::before {
         display: none
       }
     }
@@ -2060,7 +2062,8 @@
                 class="btn line" href="#services">See all services</a></div>
           </div>
           <div class="report" aria-label="What an Arthavardhan appraisal report records">
-            <div class="h"><span class="logo"><img src="AVD_Gold_Logo%20final%20png.png" alt="Arthavardhan Gold"></span><small>Appraisal report<br>contents</small></div>
+            <div class="h"><span class="logo"><img src="AVD_Gold_Logo%20final%20png.png"
+                  alt="Arthavardhan Gold"></span><small>Appraisal report<br>contents</small></div>
             <ul>
               <li>Loan or file reference and branch</li>
               <li>Item-wise description and count</li>
@@ -3134,7 +3137,7 @@
       /* ---- content ---- */
       set('.o-phone', CFG.phone);
       $$('[data-wa]').forEach(a => a.href = waUrl(a.dataset.wa)); $('#mCall').href = 'tel:' + CFG.phone.replace(/\s/g, '');
-      $('#who').innerHTML = ['Banks', 'NBFCs', 'Financial institutions', 'Gold-loan companies', 'Cooperative banks', 'Jewellers', 'Corporate gold buyers', 'The public'].map(w => `<li>${w}</li>`).join('');
+      $('#who').innerHTML = ['Banks', 'NBFCs', 'Financial institutions', 'Gold-loan companies', 'Cooperative banks', 'Jewellers', 'Corporate gold buyers', 'Families and gold owners'].map(w => `<li>${w}</li>`).join('');
       const SVC = [
         { t: 'Gold appraisal', s: 'Testing and valuation of gold offered as loan collateral at the branch, following the lender\'s prescribed procedure.', f: 'Banks, NBFCs, gold-loan companies, cooperative banks', l: ['Item-wise weighing, purity testing and description', 'Valuation at the benchmark rate the lender specifies', 'Signed appraisal record for each loan file'], o: 'Deliverable: an appraisal report for every loan file.' },
         { t: 'Re-appraisal', s: 'Independent re-testing of gold already held as security, for portfolio reviews, audits or before auctions.', f: 'Lenders reviewing existing gold-loan portfolios', l: ['Sample or full-packet re-testing', 'Comparison against the original appraisal', 'Exceptions flagged for action'], o: 'Deliverable: a re-appraisal report with any variances highlighted.' },
