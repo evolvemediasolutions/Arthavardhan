@@ -10,7 +10,7 @@
   <meta name="keywords"
     content="gold appraisal Chennai, bank gold appraiser, NBFC gold loan appraisal, collateral verification, gold re-appraisal, gold audit support, sell gold Chennai, doorstep gold valuation, IBJA gold rate today, Arthavardhan Gold">
   <meta name="author" content="Arthavardhan Gold">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="https://arthavardhandev01.vercel.app/">
   <meta name="geo.region" content="IN-TN">
   <meta name="geo.placename" content="T. Nagar, Chennai">
@@ -1561,7 +1561,7 @@
 
         .htl {
           display: grid;
-          grid-template-columns: repeat(3, minmax(0, 1fr));
+          grid-template-columns: repeat(2, minmax(0, 1fr));
           gap: 14px;
           margin-top: 24px;
           padding-top: 22px;
@@ -1612,8 +1612,8 @@
               back to 1917. We add technology-led testing, structured processes and a leadership team with industry,
               business and institutional experience.</p>
             <div class="htl">
-              <div><b>1917</b><span>NAC family heritage in gold (subject to confirmation)</span></div>
-              <div><b>Founded</b><span>Arthavardhan Gold established (year to confirm)</span></div>
+              <div><b>1917</b><span>NAC family heritage in gold</span></div>
+              <div class="hide"><b>Founded</b><span>Arthavardhan Gold established</span></div>
               <div><b>Today</b><span>Institutional appraisal &amp; acquisition operations</span></div>
             </div>
             <div class="cta"><a class="btn" href="#about">About Arthavardhan</a></div>
@@ -2022,14 +2022,21 @@
       }
     </style>
     <section class="page" id="p-about">
+      <div class="band page-head">
+        <div class="wrap">
+          <p class="rule">Company overview</p>
+          <h1>Consistency, accountability and confidence in <em>every valuation</em></h1>
+          <p class="sub">Arthavardhan Gold provides specialised gold appraisal, re-appraisal, collateral verification,
+            audit-support and acquisition services to banks, NBFCs, financial institutions, gold-loan companies,
+            cooperative banks, jewellers, corporate gold buyers and the public.</p>
+        </div>
+      </div>
       <div class="band">
         <div class="wrap ov">
           <div>
-            <p class="rule">Company overview</p>
-            <h1>Consistency, accountability and confidence in <em>every valuation</em></h1>
-            <p class="sub">Arthavardhan Gold provides specialised gold appraisal, re-appraisal, collateral verification,
-              audit-support and acquisition services to banks, NBFCs, financial institutions, gold-loan companies,
-              cooperative banks, jewellers, corporate gold buyers and the public.</p>
+            <p class="rule">Purpose &amp; Vision</p>
+            <h2>Built on institutional accountability</h2>
+            <p class="sub">Every engagement follows documented testing and valuation standards designed for banks, auditors, jewellers and families alike.</p>
           </div>
           <div class="pvm">
             <div><small>Our purpose</small>
@@ -2082,8 +2089,8 @@
               1917. That sector knowledge is strengthened by a commitment to technology-led testing, structured
               processes and a leadership team with industry, business and institutional experience.</p>
             <div class="htl">
-              <div><b>1917</b><span>NAC family heritage in gold (subject to confirmation)</span></div>
-              <div><b>Founded</b><span>Arthavardhan Gold established (year to confirm)</span></div>
+              <div><b>1917</b><span>NAC family heritage in gold</span></div>
+              <div class="hide"><b>Founded</b><span>Arthavardhan Gold established</span></div>
               <div><b>Today</b><span>Institutional appraisal &amp; acquisition operations</span></div>
             </div>
           </div>
@@ -2135,29 +2142,56 @@
         transform: scaleY(1)
       }
 
-      .svc-hero {
-        background: var(--navy);
-        color: #f3e7d3
+      .page-head {
+        background: radial-gradient(75% 95% at 80% 25%, rgba(230, 201, 138, .12) 0%, rgba(11, 70, 132, .35) 45%, transparent 75%), #052E59;
+        color: #fff;
+        position: relative;
+        overflow: hidden;
+        min-height: 300px;
+        display: flex;
+        align-items: center
       }
 
-      .svc-hero h1 {
+      .page-head::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='24' viewBox='0 0 160 24'%3E%3Cpath d='M0 12 Q40 2 80 12 T160 12' fill='none' stroke='%23E6C98A' stroke-width='1' opacity='0.16'/%3E%3C/svg%3E");
+        background-size: 160px 24px;
+        pointer-events: none
+      }
+
+      .page-head .wrap {
+        position: relative;
+        z-index: 1;
+        width: 100%
+      }
+
+      .page-head h1 {
         color: #fff
       }
 
-      .svc-hero h1 em {
-        color: var(--goldl)
+      .page-head h1 em {
+        color: #E6C98A
       }
 
-      .svc-hero .rule {
-        color: var(--goldl)
+      .page-head .rule {
+        color: #E6C98A
       }
 
-      .svc-hero .rule::before {
-        background: var(--goldl)
+      .page-head .rule::before {
+        background: #E6C98A
       }
 
-      .svc-hero .sub {
-        color: #dccab0
+      .page-head .sub {
+        color: #D6DEEA
+      }
+
+      @media(max-width:760px) {
+        .page-head {
+          min-height: auto;
+          padding-block: 44px
+        }
       }
 
       .svc-nav-wrap {
@@ -2341,7 +2375,7 @@
       }
     </style>
     <section class="page" id="p-services">
-      <div class="band svc-hero">
+      <div class="band page-head">
         <div class="wrap">
           <p class="rule">Services</p>
           <h1>Specialised gold services, <em>done by procedure</em></h1>
@@ -2542,15 +2576,22 @@
       }
     </style>
     <section class="page" id="p-institutions">
+      <div class="band page-head">
+        <div class="wrap">
+          <p class="rule">For banks, NBFCs and financial institutions</p>
+          <h1>Appraisal you can <em>audit</em></h1>
+          <p class="sub">We work as an extension of your credit and operations teams. We follow your prescribed
+            testing, valuation and documentation procedures, and record every finding so it can be traced back.</p>
+        </div>
+      </div>
       <div class="band">
         <div class="wrap instG" style="align-items:center">
           <div>
-            <p class="rule">For banks, NBFCs and financial institutions</p>
-            <h1>Appraisal you can <em>audit</em></h1>
-            <p class="sub">We work as an extension of your credit and operations teams. We follow your prescribed
-              testing, valuation and documentation procedures, and record every finding so it can be traced back.</p>
+            <p class="rule">Reporting standard</p>
+            <h2>Traceable documentation for every loan file</h2>
+            <p class="sub">Every appraisal record captures weight, purity test method, benchmark rate, discrepancies observed, and appraiser sign-off in your prescribed format.</p>
             <div class="cta"><a class="btn" href="#institutions" data-goto="proposal">Request a proposal</a><a
-                class="btn line" href="#services">See all services</a><button type="button" class="btn line" id="dlSample">Download a sample report (PDF)</button></div>
+                class="btn line" href="#services">See all services</a></div>
           </div>
           <div class="report" id="sampleReport" aria-label="What an Arthavardhan appraisal report records">
             <div class="h"><span class="logo"><img src="AVD_Gold_Logo%20final%20png.png"
@@ -2852,13 +2893,19 @@
       }
     </style>
     <section class="page" id="p-sell">
+      <div class="band page-head">
+        <div class="wrap">
+          <p class="rule">For individuals, jewellers and corporate buyers</p>
+          <h1>Sell your gold with the <em>same rigour</em> banks rely on</h1>
+          <p class="sub">We buy gold jewellery, coins and bars using the same testing protocols and documentation we
+            provide to banks. You see every step, and every figure is given to you in writing.</p>
+        </div>
+      </div>
       <div class="band">
         <div class="wrap sellG">
           <div>
-            <p class="rule">For individuals, jewellers and corporate buyers</p>
-            <h1>Sell your gold with the <em>same rigour</em> banks rely on</h1>
-            <p class="sub">We buy gold jewellery, coins and bars using the same testing protocols and documentation we
-              provide to banks. You see every step, and every figure is given to you in writing.</p>
+            <p class="rule">How selling works</p>
+            <h2>Four transparent steps at our office</h2>
             <ol class="steps">
               <li>
                 <div>
@@ -3046,13 +3093,19 @@
       }
     </style>
     <section class="page" id="p-doorstep">
+      <div class="band page-head">
+        <div class="wrap">
+          <p class="rule">Doorstep service</p>
+          <h1>Gold valuation <em>at your doorstep</em></h1>
+          <p class="sub">Our team visits your home or office with calibrated testing equipment. Your gold is tested in
+            front of you, valued in writing and, if you choose to sell, paid for on the spot to your bank account.</p>
+        </div>
+      </div>
       <div class="band">
         <div class="wrap dsG">
           <div>
-            <p class="rule">Doorstep service</p>
-            <h1>Gold valuation <em>at your doorstep</em></h1>
-            <p class="sub">Our team visits your home or office with calibrated testing equipment. Your gold is tested in
-              front of you, valued in writing and, if you choose to sell, paid for on the spot to your bank account.</p>
+            <p class="rule">What to expect</p>
+            <h2>How a doorstep visit works</h2>
             <ul class="vis">
               <li><b>Before the visit</b>
                 <p>We confirm your slot on WhatsApp and share the names of the team members who will visit.</p>
@@ -3252,13 +3305,17 @@
       }
     </style>
     <section class="page" id="p-rates">
-      <div class="band">
+      <div class="band page-head">
         <div class="wrap">
           <p class="rule">Gold rate</p>
           <h1>Today's <em>gold rate</em></h1>
           <p class="sub">The India Bullion and Jewellers Association (IBJA) publishes India's benchmark gold rates every
             working day, at the opening (AM) and closing (PM). The RBI directs banks and NBFCs to use these rates for
             lending against gold, and they are our reference rate too.</p>
+        </div>
+      </div>
+      <div class="band">
+        <div class="wrap">
           <div class="board">
             <div><small>22K · Gold 916</small><b class="r22">–</b><span class="p22"></span></div>
             <div><small>18K · Gold 750</small><b class="r18">–</b><span class="p18"></span></div>
@@ -3456,13 +3513,19 @@
       }
     </style>
     <section class="page" id="p-contact">
+      <div class="band page-head">
+        <div class="wrap">
+          <p class="rule">Contact</p>
+          <h1>Talk to <em>Arthavardhan Gold</em></h1>
+          <p class="sub">Institutions can request a proposal or an empanelment discussion. Individuals can book a
+            visit to sell gold. We reply on WhatsApp during working hours.</p>
+        </div>
+      </div>
       <div class="band">
         <div class="wrap ctG">
           <div>
-            <p class="rule">Contact</p>
-            <h1>Talk to <em>Arthavardhan Gold</em></h1>
-            <p class="sub">Institutions can request a proposal or an empanelment discussion. Individuals can book a
-              visit to sell gold. We reply on WhatsApp during working hours.</p>
+            <p class="rule">Office &amp; enquiries</p>
+            <h2>Visit us in T. Nagar or send a message</h2>
             <div class="addr">
               <h3>Office</h3>
               <p class="o-address">N Usman Rd, T. Nagar, Chennai, Tamil Nadu – 600017</p>
@@ -3520,6 +3583,16 @@
             <div>
               <h3 style="color:var(--navy);margin-bottom:10px">For institutions</h3>
               <div class="faq" id="faqsInst"></div>
+            </div>
+          </div>
+          <div style="margin-top:32px;padding:24px 28px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px">
+            <div>
+              <h3 style="color:var(--navy);margin:0">Still have a question?</h3>
+              <p class="small" style="margin-top:4px">Speak with our team directly during working hours.</p>
+            </div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap">
+              <a class="btn" href="#" data-wa="Hello Arthavardhan Gold, I have a question." target="_blank" rel="noopener">WhatsApp us</a>
+              <a class="btn line row-phone" id="faqCall" href="#">Call us</a>
             </div>
           </div>
         </div>
@@ -3633,9 +3706,8 @@
         </ul>
       </div>
     </div>
-    <div class="fine" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+    <div class="fine" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-bottom:80px">
       <span>Gold rates are per gram of pure metal, excluding GST and making charges. © <span id="yrNow">2026</span> <span class="o-legal">Arthavardhan Gold</span></span>
-      <span style="display:flex;gap:16px"><a href="#privacy" id="openPrivacy">Privacy Policy</a><a href="#terms" id="openTerms">Terms</a></span>
     </div>
   </footer>
 
@@ -3764,7 +3836,7 @@
       toggleRow('.row-email', CFG.email, $('#fEmail'), 'mailto:');
       set('.o-hours', CFG.hours);
       $$('.row-hours').forEach(el => el.classList.toggle('hide', !CFG.hours));
-      if (CFG.phone) { $('#mCall').href = 'tel:' + CFG.phone.replace(/\s/g, ''); } else { $('#mCall').href = '#contact'; }
+      if (CFG.phone) { $('#mCall').href = 'tel:' + CFG.phone.replace(/\s/g, ''); if ($('#faqCall')) { $('#faqCall').href = 'tel:' + CFG.phone.replace(/\s/g, ''); $('#faqCall').textContent = 'Call ' + CFG.phone; } } else { $('#mCall').href = '#contact'; }
       $$('[data-wa]').forEach(a => {
         if (CFG.wa) a.href = waUrl(a.dataset.wa);
         else { a.href = '#contact'; a.removeAttribute('target'); }
@@ -3860,31 +3932,21 @@
       $('#rail').innerHTML = railHtml([['Mandate', 'We agree the scope, procedure, benchmark rate and reporting format with you.'], ['Testing', 'Gold is weighed and tested on calibrated equipment, and every result is recorded.'], ['Report', 'Findings are reported clearly and backed by evidence, in your format.'], ['Escalation and review', 'Discrepancies are escalated promptly, and the process is reviewed regularly.']]);
       $('#rail2').innerHTML = railHtml([['Introduction', 'We meet your credit, operations or audit team to understand the requirement.'], ['Procedure alignment', 'We map your prescribed testing, valuation and documentation steps.'], ['Deployment', 'Trained appraisers are assigned to branches or audit drives, under supervision.'], ['Reporting rhythm', 'You get reports per file, plus agreed summaries and an escalation route.']]);
 
-      /* ---- FAQs: 5 Individuals + 5 Institutions ---- */
+      /* ---- FAQs: 6 Individuals + 3 Institutions ---- */
       const mkFaq = list => list.map(f => `<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
       $('#faqsInd').innerHTML = mkFaq([
-        ['Still have a question?', 'Send us a message through the enquiry form or WhatsApp, and our team will respond during working hours.'],
         ['Can selling damage the gold?', 'We use non-destructive testing wherever the procedure allows. If a particular test would mark a piece, we tell you before doing it.'],
-        ['Can you follow our bank\'s exam procedure?', 'Yes. For institutional engagements, we follow the testing, valuation and documentation procedure prescribed by the lender.'],
+        ['Do you buy gold without a bill?', 'Eligibility and documentation requirements follow applicable KYC and legal guidelines; please check with our team before visiting.'],
+        ['Can you buy pledged gold?', 'Procedures for pledged gold depend on the lender\'s release terms and verification requirements; contact us to discuss your case.'],
+        ['How do you check purity?', 'Every item is weighed and tested on calibrated equipment in front of you, and the results are recorded in your written valuation.'],
         ['What do individuals need to sell gold?', 'The gold, an original photo ID, a PAN card where required by law, and bank account details for payment.'],
         ['Is my information kept confidential?', 'Yes. Client, borrower and seller details are kept confidential and used only for the engagement or transaction.']
       ]);
       $('#faqsInst').innerHTML = mkFaq([
         ['How quickly can you start at our branches?', 'Deployment timelines depend on branch count and procedure alignment; we confirm a schedule after reviewing your scope.'],
-        ['How do you buy gold without a bill?', 'Eligibility and documentation requirements follow applicable KYC and legal guidelines; please check with our team before visiting.'],
-        ['Can you buy pledged gold?', 'Procedures for pledged gold depend on the lender\'s release terms and verification requirements; contact us to discuss your case.'],
-        ['Is the correct purity verified?', 'Yes. Every item is weighed and tested on calibrated equipment in front of the client or branch team, and results are recorded.'],
+        ['Can you follow our bank\'s testing procedure?', 'Yes. For institutional engagements, we follow the testing, valuation and documentation procedure prescribed by the lender.'],
         ['What does your report contain?', 'It records loan/file reference, item count, gross and net weight, test method, purity, benchmark rate applied, discrepancies and appraiser sign-off.']
       ]);
-
-      /* ---- Sample Report PDF (Print one-page report) ---- */
-      if ($('#dlSample')) $('#dlSample').addEventListener('click', () => {
-        const w = window.open('', '_blank', 'width=820,height=920');
-        if (!w) { window.print(); return; }
-        const items = [...$$('#sampleReport li')].map(li => `<li>${li.textContent}</li>`).join('');
-        w.document.write(`<!DOCTYPE html><html><head><title>Sample Appraisal Report — Arthavardhan Gold</title><style>body{font-family:Georgia,serif;color:#2a2a2a;padding:40px;max-width:740px;margin:0 auto}h1{color:#052e59;font-size:26px;border-bottom:2px solid #B2822D;padding-bottom:10px}li{padding:10px 0;border-bottom:1px dotted #ccc;font-family:system-ui,sans-serif;font-size:15px}p{font-family:system-ui,sans-serif;color:#555;font-size:13px;margin-top:24px}</style></head><body><h1>Arthavardhan Gold — Sample Appraisal Report Structure</h1><ul>${items}</ul><p>${CFG.address} · Specimen structure only.</p><script>window.onload=()=>window.print()<\/script></body></html>`);
-        w.document.close();
-      });
 
       /* ---- gold rate + calculator + 30-day trend ---- */
       let CUR_RATE = null;
@@ -3982,11 +4044,6 @@
         if (CFG.wa) { waBtn.href = waUrl(msg); waBtn.classList.remove('hide'); } else { waBtn.classList.add('hide'); }
         const d = f.querySelector('.done'); d.classList.add('on'); d.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
       }));
-
-      /* ---- legal modals (Privacy & Terms) ---- */
-      const openLegal = (title, body) => alert(title + '\n\n' + body);
-      if ($('#openPrivacy')) $('#openPrivacy').addEventListener('click', e => { e.preventDefault(); openLegal('Privacy Policy', `${CFG.legalName} collects enquiry details solely to respond to appraisal, verification or acquisition requests and does not sell personal data.`); });
-      if ($('#openTerms')) $('#openTerms').addEventListener('click', e => { e.preventDefault(); openLegal('Terms of Use', `Displayed gold rates are benchmark references excluding GST and making charges. Final valuation is confirmed in writing after physical testing.`); });
 
       /* ---- router + per-page SEO + mobile drawer ---- */
       const ROUTES = {
