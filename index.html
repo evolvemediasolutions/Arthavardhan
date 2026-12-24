@@ -1821,11 +1821,23 @@
           border: 1px solid var(--gold);
           display: grid;
           place-items: center;
-          font: 600 26px "Cormorant Garamond", serif;
-          color: var(--goldt);
+          color: var(--navy);
           margin-bottom: 16px;
           position: relative;
-          z-index: 1
+          z-index: 1;
+          transition: background .25s ease, color .25s ease, border-color .25s ease, transform .25s ease
+        }
+
+        .stn .dot svg {
+          width: 28px;
+          height: 28px
+        }
+
+        .stn:hover .dot {
+          background: var(--navy);
+          color: var(--goldl);
+          border-color: var(--navy);
+          transform: translateY(-3px)
         }
 
         .stn h3 {
@@ -3956,7 +3968,13 @@
       ['Independent judgement', 'Objective reporting aligned with the relevant mandate and approved procedure.', '<path d="M22 6v32M10 14h24M10 14l-5 10h10zM34 14l-5 10h10zM15 38h14"/>'],
       ['Responsible conduct', 'KYC, payment and compliance safeguards appropriate to each engagement.', '<path d="M22 5l14 5v10c0 9-6 16-14 19C14 36 8 29 8 20V10z"/><path d="M16 21l4 4 8-8"/>']];
       const pil = PIL.map(p => `<div><div class="ico-wrap">${ic(p[2])}</div><h3>${p[0]}</h3><p>${p[1]}</p></div>`).join(''); $('#pillars').innerHTML = pil; $('#pillars2').innerHTML = pil;
-      const railHtml = a => a.map((s, i) => `<div class="stn"><div class="dot">${['I', 'II', 'III', 'IV'][i]}</div><div><h3>${s[0]}</h3><p>${s[1]}</p></div></div>`).join('');
+      const RAIL_ICONS = [
+        '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/>',
+        '<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/>',
+        '<rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 12h6M9 16h4"/>',
+        '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>'
+      ];
+      const railHtml = a => a.map((s, i) => `<div class="stn"><div class="dot">${lucide(RAIL_ICONS[i])}</div><div><h3>${s[0]}</h3><p>${s[1]}</p></div></div>`).join('');
       $('#rail').innerHTML = railHtml([['Mandate', 'We agree the scope, procedure, benchmark rate and reporting format with you.'], ['Testing', 'Gold is weighed and tested on calibrated equipment, and every result is recorded.'], ['Report', 'Findings are reported clearly and backed by evidence, in your format.'], ['Escalation and review', 'Discrepancies are escalated promptly, and the process is reviewed regularly.']]);
       $('#rail2').innerHTML = railHtml([['Introduction', 'We meet your credit, operations or audit team to understand the requirement.'], ['Procedure alignment', 'We map your prescribed testing, valuation and documentation steps.'], ['Deployment', 'Trained appraisers are assigned to branches or audit drives, under supervision.'], ['Reporting rhythm', 'You get reports per file, plus agreed summaries and an escalation route.']]);
 
