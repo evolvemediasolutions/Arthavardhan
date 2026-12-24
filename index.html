@@ -392,12 +392,14 @@
       display: flex;
       width: max-content;
       padding: 9px 0;
-      animation: run 48s linear infinite;
+      animation: run 36s linear infinite;
       will-change: transform
     }
 
-    .strip:hover .run {
-      animation-play-state: paused
+    @media(hover:hover) {
+      .strip:hover .run {
+        animation-play-state: paused
+      }
     }
 
     .strip .track {
@@ -415,11 +417,11 @@
 
     @keyframes run {
       from {
-        transform: translateX(0)
+        transform: translate3d(0, 0, 0)
       }
 
       to {
-        transform: translateX(-50%)
+        transform: translate3d(-50%, 0, 0)
       }
     }
 
@@ -460,9 +462,11 @@
       transition: border-color .25s ease, background .25s ease
     }
 
-    body.scrolled .hd nav {
-      border-color: transparent;
-      background: transparent
+    @media(min-width:961px) {
+      body.scrolled .hd nav {
+        border-color: transparent;
+        background: transparent
+      }
     }
 
     .hd nav a,
@@ -674,7 +678,8 @@
       }
 
       .hd nav.open {
-        display: flex
+        display: flex;
+        background: var(--navy) !important
       }
 
       body.nav-open .menu {
