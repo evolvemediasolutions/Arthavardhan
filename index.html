@@ -146,8 +146,8 @@
       --bg: #ffffff;
       --ivory: #faf6ee;
       --sand: #f2e8d5;
-      --ink: #2a2a2a;
-      --mute: #6b5d4f;
+      --ink: #222222;
+      --mute: #52463a;
       --gold: #B2822D;
       --goldt: #9a6e22;
       --goldl: #e6c98a;
@@ -171,7 +171,7 @@
       margin: 0;
       background: var(--bg);
       color: var(--ink);
-      font: 17px/1.68 Jost, system-ui, sans-serif;
+      font: 18px/1.7 Jost, system-ui, sans-serif;
       overflow-x: clip
     }
 
@@ -225,7 +225,7 @@
       color: var(--mute);
       max-width: 60ch;
       margin-top: 14px;
-      font-size: 18px
+      font-size: 19px
     }
 
     .rule {
@@ -233,7 +233,7 @@
       align-items: center;
       gap: 12px;
       color: var(--goldt);
-      font: 500 14px Jost, sans-serif;
+      font: 500 15px Jost, sans-serif;
       letter-spacing: .03em;
       margin-bottom: 12px
     }
@@ -336,7 +336,7 @@
     }
 
     .small {
-      font-size: 14.5px;
+      font-size: 15.5px;
       color: var(--mute)
     }
 
@@ -456,7 +456,13 @@
       margin-inline: auto;
       background: var(--ivory);
       border: 1px solid var(--line);
-      padding: 4px
+      padding: 4px;
+      transition: border-color .25s ease, background .25s ease
+    }
+
+    body.scrolled .hd nav {
+      border-color: transparent;
+      background: transparent
     }
 
     .hd nav a,
@@ -464,7 +470,7 @@
       position: relative;
       text-decoration: none;
       padding: 9px 14px;
-      font-size: 15px;
+      font-size: 16px;
       font-weight: 500;
       border-radius: 0;
       transition: background .2s, color .2s;
@@ -1252,19 +1258,24 @@
           list-style: none;
           position: relative;
           display: flex;
-          align-items: center;
-          gap: 14px;
+          flex-direction: column;
           padding: 18px 20px;
           background: var(--ivory);
           border: 1px solid var(--line);
-          font-size: 17px;
-          font-weight: 500;
           color: var(--ink);
           text-decoration: none;
           transition: transform .25s ease, background .25s ease, border-color .25s ease, box-shadow .25s ease, color .25s ease
         }
 
-        .who a::before {
+        .who-head {
+          display: flex;
+          align-items: center;
+          gap: 14px;
+          font-size: 18px;
+          font-weight: 500
+        }
+
+        .who-head::before {
           content: "";
           width: 11px;
           height: 11px;
@@ -1274,32 +1285,63 @@
           transition: transform .3s ease, background .25s ease
         }
 
-        .who a::after {
-          content: "↗";
+        .who-head::after {
+          content: "▾";
           margin-inline-start: auto;
-          font-size: 16px;
+          font-size: 14px;
           color: var(--goldt);
-          opacity: 0;
-          transform: translateX(-6px);
-          transition: opacity .25s ease, transform .25s ease
+          transition: transform .25s ease
         }
 
-        .who a:hover {
+        .who-dd {
+          display: grid;
+          grid-template-rows: 0fr;
+          opacity: 0;
+          transition: grid-template-rows .28s ease, opacity .25s ease, margin-top .25s ease
+        }
+
+        .who-dd>div {
+          overflow: hidden;
+          font-size: 15px;
+          line-height: 1.5;
+          color: var(--mute);
+          border-left: 2px solid var(--gold);
+          padding-left: 12px
+        }
+
+        .who-dd span {
+          display: block;
+          margin-top: 6px;
+          font-weight: 500;
+          color: var(--navy);
+          font-size: 14.5px
+        }
+
+        .who a:hover,
+        .who a:focus-visible {
           background: #fff;
           color: var(--navy);
-          border-color: rgba(178, 130, 45, .6);
+          border-color: rgba(178, 130, 45, .65);
           transform: translateY(-3px);
-          box-shadow: 0 12px 26px rgba(5, 46, 89, .08)
+          box-shadow: 0 14px 28px rgba(5, 46, 89, .09)
         }
 
-        .who a:hover::before {
+        .who a:hover .who-head::before,
+        .who a:focus-visible .who-head::before {
           background: var(--gold);
           transform: rotate(135deg)
         }
 
-        .who a:hover::after {
+        .who a:hover .who-head::after,
+        .who a:focus-visible .who-head::after {
+          transform: rotate(180deg)
+        }
+
+        .who a:hover .who-dd,
+        .who a:focus-visible .who-dd {
+          grid-template-rows: 1fr;
           opacity: 1;
-          transform: translateX(0)
+          margin-top: 12px
         }
 
         @media(max-width:560px) {
@@ -1473,7 +1515,7 @@
       <div class="band" style="background:var(--ivory)">
         <div class="wrap">
           <p class="rule">Our services</p>
-          <h2>Five services, one discipline</h2>
+          <h2>Our services, one discipline</h2>
           <div class="svc" id="svcList" style="margin-top:30px"></div>
         </div>
       </div>
@@ -1915,7 +1957,7 @@
       <div class="band">
         <div class="wrap">
           <div class="doors"><a class="a" href="#institutions">
-              <h2>For banks, NBFCs and institutions</h2>
+              <h2>For Banks, NBFCs and Institutions</h2>
               <p>Panel appraisal, portfolio re-appraisal, collateral verification and audit support.</p><span>Request a
                 proposal →</span>
             </a>
@@ -2444,12 +2486,7 @@
         background: #fff;
         border: 1px solid var(--line);
         padding: 26px 24px;
-        counter-increment: ctrl;
         transition: transform .26s ease, box-shadow .26s ease, border-color .26s ease
-      }
-
-      .ctrl {
-        counter-reset: ctrl
       }
 
       .ctrl-ico {
@@ -2466,19 +2503,6 @@
       .ctrl-ico svg {
         width: 20px;
         height: 20px
-      }
-
-      .ctrl div::before {
-        content: "0" counter(ctrl);
-        position: absolute;
-        top: 22px;
-        right: 22px;
-        font: 600 12.5px Jost, sans-serif;
-        letter-spacing: .12em;
-        color: var(--goldt);
-        background: var(--ivory);
-        border: 1px solid var(--line);
-        padding: 3px 9px
       }
 
       .ctrl div::after {
@@ -3518,7 +3542,7 @@
           <p class="rule">Contact</p>
           <h1>Talk to <em>Arthavardhan Gold</em></h1>
           <p class="sub">Institutions can request a proposal or an empanelment discussion. Individuals can book a
-            visit to sell gold. We reply on WhatsApp during working hours.</p>
+            doorstep visit or walk in to sell gold with confidence. We reply on WhatsApp during working hours.</p>
         </div>
       </div>
       <div class="band">
@@ -3854,14 +3878,18 @@
         $('#lendersGrid').innerHTML = CFG.approvedLenders.map(b => `<div style="padding:14px 22px;border:1px solid var(--line);background:#fff">${b.logo ? `<img src="${b.logo}" alt="${b.name}" style="height:36px">` : `<b>${b.name}</b>`}${b.metric ? `<div class="small">${b.metric}</div>` : ''}</div>`).join('');
       }
 
-      /* ---- clickable Who We Serve tiles ---- */
+      /* ---- clickable Who We Serve tiles with hover dropdown ---- */
       const WHO = [
-        ['Banks', '#institutions'], ['NBFCs', '#institutions'],
-        ['Financial institutions', '#institutions'], ['Gold-loan companies', '#institutions'],
-        ['Cooperative banks', '#institutions'], ['Jewellers', '#services'],
-        ['Corporate gold buyers', '#services'], ['Families and gold owners', '#sell']
+        ['Banks', '#institutions', 'Branch-level gold-loan appraisal, re-appraisal & audit-ready files.', 'Explore institutional services →'],
+        ['NBFCs', '#institutions', 'Standardised collateral verification aligned with your lending policy.', 'Explore institutional services →'],
+        ['Financial institutions', '#institutions', 'Independent purity checks and documented reporting for credit teams.', 'Explore institutional services →'],
+        ['Gold-loan companies', '#institutions', 'Portfolio re-appraisals, packet verification and branch support.', 'Explore institutional services →'],
+        ['Cooperative banks', '#institutions', 'Calibrated testing and signed appraisal records per loan file.', 'Explore institutional services →'],
+        ['Jewellers', '#services', 'Accurate purity testing and transparent bullion acquisition.', 'View services →'],
+        ['Corporate gold buyers', '#services', 'Assay verification and documented valuation for bulk purchases.', 'View services →'],
+        ['Families and gold owners', '#sell', 'Tested in front of you at our office or doorstep with bank payment.', 'See how selling works →']
       ];
-      $('#who').innerHTML = WHO.map(([w, h]) => `<a href="${h}">${w}</a>`).join('');
+      $('#who').innerHTML = WHO.map(([w, h, desc, cta]) => `<a href="${h}"><div class="who-head">${w}</div><div class="who-dd"><div>${desc}<span>${cta}</span></div></div></a>`).join('');
 
       /* ---- 5 services with Lucide icons + Services page sticky nav & accordion ---- */
       const SVC = [
@@ -3872,9 +3900,9 @@
         { t: 'Gold acquisition', s: 'Buying gold from individuals, jewellers and corporate holders, with the same testing discipline and full KYC.', f: 'The public, jewellers, corporate gold buyers', l: ['Testing in front of the seller', 'Valuation in writing at the day\'s benchmark', 'KYC and payment to a bank account'], o: 'Deliverable: a written valuation and payment record.', ico: '<circle cx="12" cy="12" r="9"/><path d="M9 8h6M9 12h6M11 8c2 0 3 1 3 2.5S13 13 11 13l3 4"/>' }
       ];
       const lucide = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
-      $('#svcList').innerHTML = SVC.map((s, i) => `<a href="#services" data-service-link="${i}"><div class="svc-top"><span class="svc-ico">${lucide(s.ico)}</span><span class="svc-num">0${i + 1}</span></div><h3>${s.t}</h3><p>${s.s}</p><div class="svc-ft"><span>View details</span><span class="go" aria-hidden="true">→</span></div></a>`).join('');
+      $('#svcList').innerHTML = SVC.map((s, i) => `<a href="#services" data-service-link="${i}"><div class="svc-top"><span class="svc-ico">${lucide(s.ico)}</span></div><h3>${s.t}</h3><p>${s.s}</p><div class="svc-ft"><span>View details</span><span class="go" aria-hidden="true">→</span></div></a>`).join('');
       $('#svcNav').innerHTML = SVC.map((s, i) => `<button type="button" data-sv-idx="${i}" class="${i == 0 ? 'active' : ''}">${s.t}</button>`).join('');
-      $('#svcFull').innerHTML = SVC.map((s, i) => `<div class="sv ${i == 0 ? 'open active' : ''}" id="sv-${i}"><div><div class="sv-head"><span class="sv-ico">${lucide(s.ico)}</span><div><span class="sv-num">SERVICE 0${i + 1}</span><h2>${s.t}</h2></div></div><p class="for">For: ${s.f}</p></div><div><p>${s.s}</p><button type="button" class="sv-acc-btn" data-acc="${i}" aria-expanded="${i == 0}">${i == 0 ? 'Hide scope −' : 'View scope +'}</button><div class="sv-acc-body"><ul>${s.l.map(x => `<li>${x}</li>`).join('')}</ul><p class="out">${s.o}</p></div><div style="margin-top:18px"><a class="btn line" href="${s.t == 'Gold acquisition' ? '#sell' : '#institutions'}" ${s.t == 'Gold acquisition' ? '' : 'data-goto="proposal" data-svc="' + s.t + '"'}>${s.t == 'Gold acquisition' ? 'How selling works' : 'Enquire about ' + s.t.toLowerCase()}</a></div></div></div>`).join('');
+      $('#svcFull').innerHTML = SVC.map((s, i) => `<div class="sv ${i == 0 ? 'open active' : ''}" id="sv-${i}"><div><div class="sv-head"><span class="sv-ico">${lucide(s.ico)}</span><div><h2>${s.t}</h2></div></div><p class="for">For: ${s.f}</p></div><div><p>${s.s}</p><button type="button" class="sv-acc-btn" data-acc="${i}" aria-expanded="${i == 0}">${i == 0 ? 'Hide scope −' : 'View scope +'}</button><div class="sv-acc-body"><ul>${s.l.map(x => `<li>${x}</li>`).join('')}</ul><p class="out">${s.o}</p></div><div style="margin-top:18px"><a class="btn line" href="${s.t == 'Gold acquisition' ? '#sell' : '#institutions'}" ${s.t == 'Gold acquisition' ? '' : 'data-goto="proposal" data-svc="' + s.t + '"'}>${s.t == 'Gold acquisition' ? 'How selling works' : 'Enquire about ' + s.t.toLowerCase()}</a></div></div></div>`).join('');
 
       let activeSvcIdx = 0, activeSellSub = '';
       function syncSubCurrent(r) {
@@ -3927,15 +3955,14 @@
       ['Documented process', 'Clear records, traceability and defined transaction controls.', '<path d="M12 6h16l6 6v26H12z"/><path d="M28 6v6h6M17 20h12M17 25h12M17 30h8"/>'],
       ['Independent judgement', 'Objective reporting aligned with the relevant mandate and approved procedure.', '<path d="M22 6v32M10 14h24M10 14l-5 10h10zM34 14l-5 10h10zM15 38h14"/>'],
       ['Responsible conduct', 'KYC, payment and compliance safeguards appropriate to each engagement.', '<path d="M22 5l14 5v10c0 9-6 16-14 19C14 36 8 29 8 20V10z"/><path d="M16 21l4 4 8-8"/>']];
-      const pil = PIL.map((p, i) => `<div><span class="pil-num" aria-hidden="true">0${i + 1}</span><div class="ico-wrap">${ic(p[2])}</div><h3>${p[0]}</h3><p>${p[1]}</p></div>`).join(''); $('#pillars').innerHTML = pil; $('#pillars2').innerHTML = pil;
+      const pil = PIL.map(p => `<div><div class="ico-wrap">${ic(p[2])}</div><h3>${p[0]}</h3><p>${p[1]}</p></div>`).join(''); $('#pillars').innerHTML = pil; $('#pillars2').innerHTML = pil;
       const railHtml = a => a.map((s, i) => `<div class="stn"><div class="dot">${['I', 'II', 'III', 'IV'][i]}</div><div><h3>${s[0]}</h3><p>${s[1]}</p></div></div>`).join('');
       $('#rail').innerHTML = railHtml([['Mandate', 'We agree the scope, procedure, benchmark rate and reporting format with you.'], ['Testing', 'Gold is weighed and tested on calibrated equipment, and every result is recorded.'], ['Report', 'Findings are reported clearly and backed by evidence, in your format.'], ['Escalation and review', 'Discrepancies are escalated promptly, and the process is reviewed regularly.']]);
       $('#rail2').innerHTML = railHtml([['Introduction', 'We meet your credit, operations or audit team to understand the requirement.'], ['Procedure alignment', 'We map your prescribed testing, valuation and documentation steps.'], ['Deployment', 'Trained appraisers are assigned to branches or audit drives, under supervision.'], ['Reporting rhythm', 'You get reports per file, plus agreed summaries and an escalation route.']]);
 
-      /* ---- FAQs: 6 Individuals + 3 Institutions ---- */
+      /* ---- FAQs: 5 Individuals + 3 Institutions ---- */
       const mkFaq = list => list.map(f => `<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
       $('#faqsInd').innerHTML = mkFaq([
-        ['Can selling damage the gold?', 'We use non-destructive testing wherever the procedure allows. If a particular test would mark a piece, we tell you before doing it.'],
         ['Do you buy gold without a bill?', 'Eligibility and documentation requirements follow applicable KYC and legal guidelines; please check with our team before visiting.'],
         ['Can you buy pledged gold?', 'Procedures for pledged gold depend on the lender\'s release terms and verification requirements; contact us to discuss your case.'],
         ['How do you check purity?', 'Every item is weighed and tested on calibrated equipment in front of you, and the results are recorded in your written valuation.'],
@@ -4000,7 +4027,9 @@
         [['p24', R.rate24], ['p22', R.rate22], ['p18', R.rate18]].forEach(([c, v]) => set('.' + c, inr(Math.round(v * 10)) + ' per 10 g'));
         set('.o-date', R.date || ''); set('.o-sess', R.session ? (R.session == 'AM' ? 'AM (opening)' : 'PM (closing)') : '–'); set('.o-src', src);
         set('.o-when', `${R.date || ''}${R.session ? ' · ' + R.session : ''} · ${own ? 'Arthavardhan Gold rate' : 'Source: IBJA'}`);
-        const t = `<span>${own ? 'Today\'s gold rate' : 'IBJA gold rate'}${R.date ? ' · ' + R.date : ''}${R.session ? ' ' + R.session : ''}</span><span>22K 916 <b>${inr(R.rate22)}/g</b></span><span>18K 750 <b>${inr(R.rate18)}/g</b></span><span>24K 999 <b>${inr(R.rate24)}/g</b></span><span>Excl. GST and making charges</span>`;
+        const r21 = R.rate21 || Math.round((R.rate24 * 21 / 24) * 10) / 10;
+        const sil = R.silver ? `${inr(R.silver)}/g` : '—';
+        const t = `<span>916 <b>${inr(R.rate22)}/g</b></span><span>21 Carat <b>${inr(r21)}/g</b></span><span>24 Carat <b>${inr(R.rate24)}/g</b></span><span>Silver <b>${sil}</b></span>`;
         const rep = t.repeat(3); $('#run').innerHTML = `<div class="track">${rep}</div><div class="track" aria-hidden="true">${rep}</div>`;
         const h = (R.history || []).slice().reverse();
         $('#hist').innerHTML = h.length ? h.map(d => `<tr><td>${String(d.date)}</td><td>${inr(d.rate22)}</td><td>${inr(d.rate18 || d.rate24 * .75)}</td><td>${inr(d.rate24)}</td></tr>`).join('') : '<tr><td colspan="4" class="small">No recent days to show.</td></tr>';
@@ -4124,7 +4153,7 @@
       const rvIo = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); rvIo.unobserve(e.target) } }), { threshold: .12, rootMargin: '0px 0px -6% 0px' });
       tagged.forEach(el => rvIo.observe(el));
       new MutationObserver(() => { $$('.ht tbody tr:not(.rv)').forEach((el, i) => { el.classList.add('rv'); el.style.setProperty('--from', 'translateX(-20px)'); el.style.setProperty('--d', Math.min(i, 8) * 70 + 'ms'); rvIo.observe(el) }) }).observe($('#hist'), { childList: true });
-      function onScroll() { ticking = false; const dy = scrollY - lastY; lastY = scrollY; G.kick && G.kick(dy); }
+      function onScroll() { ticking = false; const dy = scrollY - lastY; lastY = scrollY; document.body.classList.toggle('scrolled', scrollY > 10); G.kick && G.kick(dy); }
       addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll) } }, { passive: true });
 
       addEventListener('hashchange', route);
